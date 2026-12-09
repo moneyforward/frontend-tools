@@ -4,3 +4,5 @@ allowBuilds:
   '@parcel/watcher': false
   esbuild: true
   unrs-resolver: true
+overrides:
+  'cross-spawn@>=7.0.4 <7.1.0': 7.1.0
