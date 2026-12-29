@@ -13,6 +13,8 @@ This package provides moneyforward's `.eslintrc` as an extensible shared config.
 npm install --save-dev eslint-config-moneyforward eslint
 ```
 
+The current config declares support for ESLint 8.57 and later 8.x releases, and ESLint 9.x. ESLint 10 is not yet supported (see [#406](https://github.com/moneyforward/frontend-tools/issues/406)). With ESLint 9, prefer Flat Config.
+
 ### 2. Configure ESLint
 
 #### 2a. for Flat Config
@@ -66,6 +68,14 @@ export default [
 ```
 
 #### 2b. for eslintrc format
+
+ESLint 9 defaults to Flat Config. If you still use an `.eslintrc.*` file with ESLint 9, set `ESLINT_USE_FLAT_CONFIG=false` in the environment when running ESLint, for example:
+
+```bash
+ESLINT_USE_FLAT_CONFIG=false npx eslint .
+```
+
+The legacy format is deprecated; prefer [migrating to Flat Config](./docs/use/migrate-to-flat-config.md).
 
 Within your ESLint config file:
 
